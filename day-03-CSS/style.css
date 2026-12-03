@@ -1,0 +1,162 @@
+.static-box {
+    position: static;
+    background-color: lightblue;
+    padding: 20px;
+    width: 200px;
+}
+
+.relative-box {
+    position: relative;
+    left: 30px;
+    top: 10px;
+
+    background-color: lightgreen;
+    padding: 20px;
+    width: 200px;
+}
+
+.parent-box {
+    position: relative;
+    background-color: lightgray;
+    width: 350px;
+    height: 150px;
+    padding: 20px;
+}
+
+.absolute-box {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+    background-color: orange;
+    padding: 15px;
+}
+
+.fixed-box {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    background-color: red;
+    color: white;
+    padding: 15px;
+
+    z-index: 100;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+
+    background-color: navy;
+    padding: 20px;
+
+    z-index: 50;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+}
+
+.content {
+    height: 1000px;
+    padding: 20px;
+}
+
+.box-one {
+    position: relative;
+    background-color: blue;
+    color: white;
+
+    width: 150px;
+    height: 100px;
+
+    z-index: 1;
+}
+
+.box-two {
+    position: relative;
+    background-color: red;
+    color: white;
+
+    width: 150px;
+    height: 100px;
+
+    margin-top: -50px;
+    margin-left: 50px;
+
+    z-index: 2;
+}
+
+.header {
+    background-color: lightgray;
+    padding: 20px;
+    text-align: center;
+}
+
+.sticky-nav {
+    position: sticky;
+    top: 0;
+    background-color: #222;
+    padding: 15px;
+    z-index: 100;
+}
+
+.sticky-nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+
+.card {
+    position: relative;
+
+    width: 300px;
+    padding: 30px;
+    margin: 50px;
+
+    background-color: white;
+    border: 2px solid gray;
+}
+
+.badge {
+    position: absolute;
+
+    top: -15px;
+    right: -15px;
+
+    background-color: red;
+    color: white;
+
+    padding: 10px 15px;
+
+    z-index: 2;
+}
+
+.card button {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+p {
+    color: green;
+}
+
+.text {
+    color: blue;
+}
+
+#demo {
+    color:red;
+}
+#demo {
+    color: red;
+}
+
+.text {
+    color: blue !important;
+}
