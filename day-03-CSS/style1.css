@@ -1,0 +1,105 @@
+
+/* Basic page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background-color: #ebc4f8;
+    color: black;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation */
+nav {
+    background-color: #787676;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(255, 251, 251);
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Hover effect */
+nav a:hover {
+    color: rgb(242, 242, 8);
+}
+
+/* Main content */
+main {
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+/* Sections */
+section {
+    background-color: rgb(229, 189, 189);
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* Headings */
+h2 {
+    color: #344a40;
+    margin-bottom: 10px;
+}
+
+/* Paragraphs */
+p {
+    margin-bottom: 10px;
+}
+
+/* Profile image */
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Lists */
+ul {
+    margin-left: 25px;
+}
+
+/* Class selector */
+.highlight {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* ID selector */
+#contact {
+    background-color: #cedef5;
+}
+
+/* Input focus effect */
+input:focus {
+    border: 2px solid blue;
+    outline: none;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
