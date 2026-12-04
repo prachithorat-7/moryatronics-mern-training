@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - CSS Grid</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+        }
+
+        /* Main Grid Layout */
+        .dashboard {
+            min-height: 100vh;
+            display: grid;
+
+            grid-template-columns: 220px 1fr;
+            grid-template-rows: 70px 1fr 50px;
+
+            grid-template-areas:
+                "header header"
+                "sidebar main"
+                "footer footer";
+
+            gap: 10px;
+            padding: 10px;
+        }
+
+        /* Header */
+        .header {
+            grid-area: header;
+            background-color: #1e293b;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            grid-area: sidebar;
+            background-color: #334155;
+            color: white;
+            padding: 20px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .sidebar li {
+            padding: 12px;
+            margin-bottom: 8px;
+            background-color: #475569;
+            border-radius: 5px;
+        }
+
+        /* Main Content */
+        .main {
+            grid-area: main;
+            background-color: white;
+            padding: 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: #e0f2fe;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        .footer {
+            grid-area: footer;
+            background-color: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 700px) {
+            .dashboard {
+                grid-template-columns: 1fr;
+                grid-template-rows: 70px auto 1fr 50px;
+
+                grid-template-areas:
+                    "header"
+                    "sidebar"
+                    "main"
+                    "footer";
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <header class="header">
+            <h2>Admin Dashboard</h2>
+            <span>Welcome, Admin</span>
+        </header>
+
+        <aside class="sidebar">
+            <h3>Menu</h3>
+            <ul>
+                <li>Dashboard</li>
+                <li>Users</li>
+                <li>Products</li>
+                <li>Orders</li>
+                <li>Settings</li>
+            </ul>
+        </aside>
+
+        <main class="main">
+            <h2>Dashboard Overview</h2>
+            <p>Welcome to your admin dashboard.</p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Total Users</h3>
+                    <h2>1,250</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Total Products</h3>
+                    <h2>850</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Total Orders</h3>
+                    <h2>320</h2>
+                </div>
+                
+
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>© 2026 Admin Dashboard. All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
