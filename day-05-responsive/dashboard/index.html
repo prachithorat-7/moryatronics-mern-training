@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Responsive admin dashboard">
+
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="logo">
+                AdminPanel
+            </div>
+
+            <div class="user-info">
+                <span>Welcome, Prachi!</span>
+                <div class="avatar">P</div>
+            </div>
+
+        </header>
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h3>MENU</h3>
+
+            <nav class="sidebar-nav">
+                <a href="#" class="active">🏠 Dashboard</a>
+                <a href="#">👤 Users</a>
+                <a href="#">📊 Analytics</a>
+                <a href="#">📦 Products</a>
+                <a href="#">🛒 Orders</a>
+                <a href="#">⚙️ Settings</a>
+                <a href="#">🚪 Logout</a>
+            </nav>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <div class="page-heading">
+                <h1>Dashboard Overview</h1>
+                <p>Welcome to your admin dashboard.</p>
+            </div>
+
+            <!-- STATISTICS CARDS -->
+            <section class="cards">
+
+                <div class="card users">
+                    <div class="card-icon">👥</div>
+                    <h3>Total Users</h3>
+                    <p class="number">1,250</p>
+                    <span>+12% this month</span>
+                </div>
+
+                <div class="card revenue">
+                    <div class="card-icon">💰</div>
+                    <h3>Total Revenue</h3>
+                    <p class="number">₹25,000</p>
+                    <span>+8% this month</span>
+                </div>
+
+                <div class="card orders">
+                    <div class="card-icon">📦</div>
+                    <h3>Total Orders</h3>
+                    <p class="number">350</p>
+                    <span>+15% this month</span>
+                </div>
+
+                <div class="card visitors">
+                    <div class="card-icon">🌐</div>
+                    <h3>Total Visitors</h3>
+                    <p class="number">5,600</p>
+                    <span>+20% this month</span>
+                </div>
+
+            </section>
+
+            <!-- RECENT ACTIVITY -->
+            <section class="activity">
+
+                <h2>Recent Activity</h2>
+
+                <div class="table-container">
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Activity</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Rahul</td>
+                                <td>New Registration</td>
+                                <td>07 Dec 2026</td>
+                                <td><span class="status success">Completed</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Priya</td>
+                                <td>New Order</td>
+                                <td>06 Dec 2026</td>
+                                <td><span class="status pending">Pending</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Amit</td>
+                                <td>Payment Received</td>
+                                <td>05 Dec 2026</td>
+                                <td><span class="status success">Completed</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Sneha</td>
+                                <td>Account Updated</td>
+                                <td>04 Dec 2026</td>
+                                <td><span class="status pending">Pending</span></td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>© 2026 AdminPanel. All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
