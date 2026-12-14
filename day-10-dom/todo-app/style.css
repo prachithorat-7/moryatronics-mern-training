@@ -1,188 +1,136 @@
 
-// Get HTML elements
-const todoInput = document.getElementById("todoInput");
-const addBtn = document.getElementById("addBtn");
-const todoList = document.getElementById("todoList");
-const todoCount = document.getElementById("todoCount");
-const filterButtons = document.querySelectorAll(".filter-btn");
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-// Store all todos
-let todos = [];
+body {
+    font-family: Arial, sans-serif;
+    background: #d4d5d6;
+    padding: 30px 15px;
+}
 
-// Current filter
-let currentFilter = "all";
+.container {
+    max-width: 550px;
+    margin: 40px auto;
+    background: rgb(236, 250, 245);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
 
+h1 {
+    text-align: center;
+    color: #8420ac;
+    margin-bottom: 10px;
+}
 
-// Add a new todo
-function addTodo() {
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
 
-    const task = todoInput.value.trim();
+.input-section {
+    display: flex;
+    gap: 10px;
+}
 
-    // Ignore empty input
-    if (task === "") {
-        return;
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #b12c6a;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#todoCount {
+    margin: 20px 0;
+    color: #475569;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.filter-btn.active {
+    background: #764a88;
+    color: white;
+}
+
+#todoList {
+    list-style: none;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.todo-item span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.todo-item.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.todo-actions {
+    display: flex;
+    gap: 6px;
+}
+
+.complete-btn {
+    background: #16a34a;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
     }
 
-    const todo = {
-        id: Date.now(),
-        text: task,
-        completed: false
-    };
-
-    todos.push(todo);
-
-    todoInput.value = "";
-
-    displayTodos();
-}
-
-
-// Display todos
-function displayTodos() {
-
-    todoList.innerHTML = "";
-
-    let filteredTodos = todos;
-
-    // Apply filter
-    if (currentFilter === "active") {
-        filteredTodos = todos.filter(todo => !todo.completed);
+    .input-section {
+        flex-direction: column;
     }
 
-    else if (currentFilter === "completed") {
-        filteredTodos = todos.filter(todo => todo.completed);
+    .filters {
+        flex-wrap: wrap;
     }
 
-    // Create todo elements
-    filteredTodos.forEach(todo => {
-
-        const li = document.createElement("li");
-
-        li.className = "todo-item";
-
-        if (todo.completed) {
-            li.classList.add("completed");
-        }
-
-        const span = document.createElement("span");
-
-        span.textContent = todo.text;
-
-        // Complete button
-        const completeBtn = document.createElement("button");
-
-        completeBtn.textContent = todo.completed
-            ? "Undo"
-            : "Complete";
-
-        completeBtn.className = "complete-btn";
-
-        completeBtn.addEventListener("click", function() {
-            toggleTodo(todo.id);
-        });
-
-        // Delete button
-        const deleteBtn = document.createElement("button");
-
-        deleteBtn.textContent = "Delete";
-
-        deleteBtn.className = "delete-btn";
-
-        deleteBtn.addEventListener("click", function() {
-            deleteTodo(todo.id);
-        });
-
-        const actions = document.createElement("div");
-        actions.className = "todo-actions";
-
-        actions.appendChild(completeBtn);
-        actions.appendChild(deleteBtn);
-
-        li.appendChild(span);
-        li.appendChild(actions);
-
-        todoList.appendChild(li);
-
-    });
-
-    updateCount();
-}
-
-
-// Mark todo complete or incomplete
-function toggleTodo(id) {
-
-    todos = todos.map(todo => {
-
-        if (todo.id === id) {
-            return {
-                ...todo,
-                completed: !todo.completed
-            };
-        }
-
-        return todo;
-
-    });
-
-    displayTodos();
-}
-
-
-// Delete todo
-function deleteTodo(id) {
-
-    todos = todos.filter(todo => todo.id !== id);
-
-    displayTodos();
-}
-
-
-// Update remaining task count
-function updateCount() {
-
-    const remaining = todos.filter(
-        todo => !todo.completed
-    ).length;
-
-    todoCount.textContent =
-        "Remaining tasks: " + remaining;
-}
-
-
-// Filter todos
-filterButtons.forEach(button => {
-
-    button.addEventListener("click", function() {
-
-        currentFilter = button.dataset.filter;
-
-        filterButtons.forEach(btn => {
-            btn.classList.remove("active");
-        });
-
-        button.classList.add("active");
-
-        displayTodos();
-
-    });
-
-});
-
-
-// Add button click event
-addBtn.addEventListener("click", addTodo);
-
-
-// Add task using Enter key
-todoInput.addEventListener("keydown", function(event) {
-
-    if (event.key === "Enter") {
-        addTodo();
+    .filters button {
+        flex: 1;
+        padding: 10px 8px;
     }
-
-});
-
-
-// Initial display
-displayTodos();
+}
