@@ -1,0 +1,99 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #243b64;
+}
+
+.section {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #00000015;
+}
+
+button {
+    background: #315fba;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px 0;
+}
+
+button:hover {
+    background: #21478f;
+}
+
+input,
+select {
+    padding: 10px;
+    width: 100%;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.result {
+    background: #eef3ff;
+    padding: 12px;
+    border-radius: 5px;
+    margin-top: 10px;
+    min-height: 40px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.event-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f1f3f7;
+    padding: 8px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.event-list li button {
+    background: #dc3545;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.parent-box {
+    background: #dce9ff;
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.child-box {
+    background: #ffd9a8;
+    padding: 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
