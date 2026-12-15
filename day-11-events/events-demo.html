@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Day 11 - Events and Event Delegation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Day 11: Events and Event Delegation</h1>
+
+        <!-- 1. Click Event -->
+        <section class="section">
+            <h2>1. Click Event</h2>
+
+            <button id="clickBtn">Click Me</button>
+
+            <p id="clickResult" class="result">
+                Button not clicked yet.
+            </p>
+        </section>
+
+
+        <!-- 2. Input Event -->
+        <section class="section">
+            <h2>2. Input Event</h2>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter your name"
+            >
+
+            <p id="inputResult" class="result">
+                Your name will appear here.
+            </p>
+        </section>
+
+
+        <!-- 3. Change Event -->
+        <section class="section">
+            <h2>3. Change Event</h2>
+
+            <select id="courseSelect">
+                <option value="">Select a course</option>
+                <option value="MERN Stack">MERN Stack</option>
+                <option value="Java">Java</option>
+                <option value="Python">Python</option>
+            </select>
+
+            <p id="changeResult" class="result">
+                No course selected.
+            </p>
+        </section>
+
+
+        <!-- 4. Submit Event -->
+        <section class="section">
+            <h2>4. Submit Event</h2>
+
+            <form id="myForm">
+                <input
+                    type="email"
+                    id="emailInput"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <p id="formResult" class="result"></p>
+        </section>
+
+
+        <!-- 5. Keydown Event -->
+        <section class="section">
+            <h2>5. Keydown Event</h2>
+
+            <input
+                type="text"
+                id="keyInput"
+                placeholder="Press any keyboard key"
+            >
+
+            <p id="keyResult" class="result">
+                Your key will appear here.
+            </p>
+        </section>
+
+
+        <!-- 6. preventDefault -->
+        <section class="section">
+            <h2>6. preventDefault()</h2>
+
+            <a href="https://www.google.com" id="googleLink">
+                Open Google
+            </a>
+
+            <p id="preventResult" class="result"></p>
+        </section>
+
+
+        <!-- 7. Bubbling and Capturing -->
+        <section class="section">
+            <h2>7. Event Bubbling and Capturing</h2>
+
+            <p>Click the child box and check the console.</p>
+
+            <div class="parent-box" id="parentBox">
+                Parent Box
+
+                <div class="child-box" id="childBox">
+                    Child Box - Click Here
+                </div>
+            </div>
+
+            <button id="bubblingBtn">Test Bubbling</button>
+
+            <button id="capturingBtn">Test Capturing</button>
+
+            <p id="propagationResult" class="result"></p>
+        </section>
+
+
+        <!-- 8. stopPropagation -->
+        <section class="section">
+            <h2>8. stopPropagation()</h2>
+
+            <p>Click the child box and check the console.</p>
+
+            <div class="parent-box" id="stopParent">
+                Parent Box
+
+                <div class="child-box" id="stopChild">
+                    Child Box - Click Here
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 9. Event Delegation -->
+        <section class="section">
+            <h2>9. Event Delegation</h2>
+
+            <p>
+                Add items, click their text to complete them,
+                or click Delete to remove them.
+            </p>
+
+            <input
+                type="text"
+                id="itemInput"
+                placeholder="Enter a new item"
+            >
+
+            <button id="addItemBtn">Add Item</button>
+
+            <ul id="itemList" class="event-list">
+
+                <li>
+                    <span>Learn HTML</span>
+                    <button class="deleteBtn">Delete</button>
+                </li>
+
+                <li>
+                    <span>Learn CSS</span>
+                    <button class="deleteBtn">Delete</button>
+                </li>
+
+                <li>
+                    <span>Learn JavaScript</span>
+                    <button class="deleteBtn">Delete</button>
+                </li>
+
+            </ul>
+
+            <p id="delegationResult" class="result">
+                Click an item to mark it completed.
+            </p>
+        </section>
+
+
+        <!-- Completion -->
+        <section class="section">
+            <h2>Day 11 Completed!</h2>
+
+            <p>
+                You have practised JavaScript events,
+                bubbling, capturing and event delegation.
+            </p>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
