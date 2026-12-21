@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fetch API Practice</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        padding: 20px;
+      }
+
+      h1 {
+        text-align: center;
+      }
+
+      .container {
+        background: white;
+        padding: 20px;
+        margin: 15px auto;
+        max-width: 700px;
+        border-radius: 8px;
+      }
+
+      button {
+        padding: 10px 15px;
+        margin: 5px;
+        border: none;
+        background: #2563eb;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #1d4ed8;
+      }
+
+      #output {
+        background: white;
+        padding: 15px;
+        margin-top: 20px;
+        border-radius: 8px;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .post {
+        border-bottom: 1px solid #ddd;
+        padding: 10px;
+      }
+
+      #status {
+        text-align: center;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Fetch API Practice</h1>
+
+    <div class="container">
+      <h2>GET Methods</h2>
+
+      <button onclick="getPosts()">Get All Posts</button>
+      <button onclick="getOnePost()">Get One Post</button>
+    </div>
+
+    <div class="container">
+      <h2>POST Method</h2>
+      <button onclick="createPost()">Create Post</button>
+    </div>
+
+    <div class="container">
+      <h2>PUT Method</h2>
+      <button onclick="updatePost()">Update Post</button>
+    </div>
+
+    <div class="container">
+      <h2>DELETE Method</h2>
+      <button onclick="deletePost()">Delete Post</button>
+    </div>
+
+    <p id="status"></p>
+
+    <div id="output">
+      <h2>API Results</h2>
+      <div id="result">Click any button to see results.</div>
+    </div>
+
+    <script src="fetch.js"></script>
+  </body>
+</html>
