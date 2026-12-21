@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f3f6;
+  padding: 30px 15px;
+}
+
+.container {
+  max-width: 650px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px #ccc;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 12px 20px;
+  background: #24292f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #444;
+}
+
+#message {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.profile {
+  text-align: center;
+  padding: 20px;
+}
+
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 12px;
+}
+
+.profile h2 {
+  margin-bottom: 10px;
+}
+
+.profile p {
+  margin: 8px 0;
+  color: #555;
+}
+
+#repos {
+  margin-top: 20px;
+}
+
+.repo {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 7px;
+  margin-bottom: 10px;
+}
+
+.repo a {
+  color: #0969da;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.repo p {
+  margin-top: 8px;
+  color: #555;
+}
+
+@media (max-width: 480px) {
+  .search-box {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+}
